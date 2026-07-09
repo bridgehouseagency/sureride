@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SureRide Auto Sales &amp; J&amp;M Auto Care Detailing | Flyer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0a0a0a;
+    --paper:#f6f7f3;
+    --white:#ffffff;
+    --green:#6cd808;
+    --green-deep:#2f6303;
+    --steel:#3f5560;
+    --steel-tint:#eef3f2;
+    --green-tint:#eef8e2;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    background:#d8d9d4;
+    font-family:'Exo',Arial,sans-serif;
+    color:var(--ink);
+    display:flex;
+    justify-content:center;
+    padding:32px 12px;
+  }
+  .page{
+    width:8.5in;
+    min-height:11in;
+    background:var(--paper);
+    box-shadow:0 20px 60px rgba(0,0,0,.35);
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+  h1,h2,h3,.eyebrow,.wordmark,.stat-num{
+    font-family:'Poppins',Arial,sans-serif;
+  }
+
+  /* ---------- Header ---------- */
+  .head{
+    background:var(--ink);
+    color:var(--white);
+    padding:0.5in 0.55in 0.4in;
+    position:relative;
+  }
+  .head::after{
+    content:"";
+    position:absolute;
+    left:0; right:0; bottom:0;
+    height:6px;
+    background:linear-gradient(90deg,var(--green),var(--steel) 70%);
+  }
+  .lockup{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    flex-wrap:wrap;
+  }
+  .brand{display:flex;align-items:center;gap:9px;}
+  .brand svg{width:34px;height:20px;flex-shrink:0;}
+  .brand-name{font-weight:800;font-size:19px;line-height:1;letter-spacing:.2px;}
+  .brand-name small{display:block;font-family:'Exo',sans-serif;font-weight:600;font-size:9px;letter-spacing:1.5px;color:var(--green);margin-top:3px;}
+  .brand.jm .brand-name small{color:#8fc7d8;}
+  .lockup-x{font-weight:600;font-size:16px;color:#666;padding:0 2px;}
+
+  .head h1{
+    margin:22px 0 8px;
+    font-size:34px;
+    line-height:1.08;
+    font-weight:800;
+    max-width:6.6in;
+    text-wrap:balance;
+  }
+  .head h1 em{font-style:normal;color:var(--green);}
+  .head p{
+    margin:0;
+    font-size:13.5px;
+    color:#d7d8d3;
+    max-width:5.6in;
+    line-height:1.5;
+  }
+
+  /* ---------- Body ---------- */
+  .body{
+    padding:0.42in 0.55in 0;
+    flex:1;
+  }
+
+  .split{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+    margin-top:2px;
+  }
+  .panel{
+    border-radius:10px;
+    padding:20px 20px 22px;
+    display:flex;
+    flex-direction:column;
+  }
+  .panel.sales{background:var(--green-tint); border:1px solid #d7ecc2;}
+  .panel.detail{background:var(--steel-tint); border:1px solid #d3e2e0;}
+
+  .panel-head{display:flex;align-items:center;gap:10px;margin-bottom:4px;}
+  .panel-icon{
+    width:34px;height:34px;border-radius:8px;
+    display:flex;align-items:center;justify-content:center;
+    flex-shrink:0;
+  }
+  .panel.sales .panel-icon{background:var(--green);}
+  .panel.detail .panel-icon{background:var(--steel);}
+  .panel-icon svg{width:19px;height:19px;}
+
+  .panel-head .eyebrow{
+    display:block;
+    font-size:9.5px;
+    font-weight:700;
+    letter-spacing:1.4px;
+    text-transform:uppercase;
+    color:#6b6f65;
+  }
+  .panel.detail .panel-head .eyebrow{color:#5c6e6b;}
+  .panel-head h2{margin:1px 0 0;font-size:17px;font-weight:700;line-height:1.15;}
+
+  .panel-tag{
+    font-size:12px;
+    font-style:italic;
+    color:#4a4f45;
+    margin:6px 0 14px;
+  }
+  .panel.detail .panel-tag{color:#3f5550;}
+
+  .svc-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px;flex:1;}
+  .svc-list li{
+    display:flex;
+    align-items:flex-start;
+    gap:9px;
+    font-size:12.5px;
+    line-height:1.4;
+  }
+  .svc-list b{display:block;font-weight:700;font-size:12.5px;}
+  .svc-list span{display:block;color:#565b51;font-size:11.5px;margin-top:1px;}
+  .panel.detail .svc-list span{color:#4d5f5b;}
+  .tick{
+    width:15px;height:15px;border-radius:50%;
+    flex-shrink:0;margin-top:1px;
+    display:flex;align-items:center;justify-content:center;
+    font-size:9px;color:#fff;font-weight:700;
+  }
+  .panel.sales .tick{background:var(--green-deep);}
+  .panel.detail .tick{background:var(--steel);}
+
+  /* ---------- Bridge strip ---------- */
+  .bridge{
+    margin:22px 0 0;
+    background:var(--ink);
+    color:var(--white);
+    border-radius:10px;
+    padding:16px 22px;
+    display:flex;
+    align-items:center;
+    gap:16px;
+    justify-content:space-between;
+  }
+  .bridge h3{margin:0 0 3px;font-size:15px;font-weight:700;}
+  .bridge p{margin:0;font-size:11.5px;color:#c9cac5;max-width:4.6in;line-height:1.4;}
+  .bridge .badge{
+    font-family:'Poppins',sans-serif;
+    font-weight:800;
+    font-size:11px;
+    letter-spacing:.5px;
+    background:var(--green);
+    color:var(--ink);
+    padding:9px 14px;
+    border-radius:7px;
+    white-space:nowrap;
+  }
+
+  /* ---------- Work strip (photos/proof) ---------- */
+  .proof{
+    margin-top:22px;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+  }
+  .proof .cell{
+    background:var(--white);
+    border:1px solid #e3e4de;
+    border-radius:9px;
+    padding:12px 10px;
+    text-align:center;
+  }
+  .proof .stat-num{font-size:19px;font-weight:800;color:var(--green-deep);line-height:1;}
+  .proof .stat-lbl{font-size:9px;color:#6b6f65;text-transform:uppercase;letter-spacing:.8px;margin-top:4px;font-weight:600;}
+
+  /* ---------- Process steps ---------- */
+  .steps{margin-top:26px;}
+  .step-head{margin-bottom:12px;}
+  .step-head .eyebrow{
+    display:block;font-size:9.5px;font-weight:700;letter-spacing:1.4px;
+    text-transform:uppercase;color:#6b6f65;
+  }
+  .step-head h3{margin:2px 0 0;font-size:16px;font-weight:700;}
+  .step-row{display:flex;align-items:center;gap:10px;}
+  .step{
+    flex:1;
+    background:var(--white);
+    border:1px solid #e3e4de;
+    border-radius:10px;
+    padding:14px 14px 14px 12px;
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+  }
+  .step-no{
+    width:24px;height:24px;border-radius:50%;
+    background:var(--ink);color:var(--white);
+    font-family:'Poppins',sans-serif;font-weight:800;font-size:12px;line-height:1;
+    display:flex;align-items:center;justify-content:center;flex-shrink:0;
+    text-align:center;
+  }
+  .step b{display:block;font-size:12.5px;font-weight:700;}
+  .step span{display:block;font-size:11px;color:#5c6156;margin-top:2px;line-height:1.35;}
+  .step-arrow{font-size:16px;color:#b7bab1;flex-shrink:0;}
+
+  /* ---------- Footer / contact ---------- */
+  .foot{
+    margin-top:24px;
+    background:linear-gradient(120deg,var(--ink) 0%,#152018 100%);
+    color:var(--white);
+    padding:22px 0.55in;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+  }
+  .foot-tag{font-size:12px;color:var(--green);font-weight:700;letter-spacing:.4px;margin-bottom:4px;}
+  .foot-tag2{font-size:11px;color:#9aa39a;}
+  .contact-grid{display:flex;gap:26px;}
+  .contact-item{display:flex;align-items:center;gap:9px;}
+  .contact-item svg{width:17px;height:17px;flex-shrink:0;}
+  .contact-item b{display:block;font-size:12.5px;font-weight:700;line-height:1.35;}
+  .contact-item span{display:block;font-size:9px;color:#9aa39a;text-transform:uppercase;letter-spacing:1px;}
+
+  @media print{
+    body{background:none;padding:0;}
+    .page{box-shadow:none;width:auto;min-height:auto;}
+    @page{size:letter;margin:0;}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="head">
+    <div class="lockup">
+      <div class="brand sr">
+        <svg viewBox="0 0 140 80" fill="none">
+          <path d="M8 46 C 8 46, 18 44, 26 36 C 36 26, 50 16, 68 16 C 84 16, 96 24, 104 32 L 118 32 C 124 32, 128 36, 128 42 L 128 48 C 128 50, 126 52, 124 52 L 12 52 C 9 52, 8 50, 8 47 Z" stroke="#6CD808" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="34" cy="54" r="8" stroke="#6CD808" stroke-width="6"/>
+          <circle cx="102" cy="54" r="8" stroke="#6CD808" stroke-width="6"/>
+          <path d="M63 8 L 78 44 L 132 2" stroke="#6CD808" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand-name">SureRide<small>AUTO SALES</small></span>
+      </div>
+      <span class="lockup-x">&times;</span>
+      <div class="brand jm">
+        <svg viewBox="0 0 100 80" fill="none">
+          <path d="M50 8 C54 26 58 30 92 40 C58 50 54 54 50 72 C46 54 42 50 8 40 C42 30 46 26 50 8 Z" stroke="#8fc7d8" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-name">J&amp;M<small>AUTO CARE DETAILING</small></span>
+      </div>
+    </div>
+    <h1>Buy Your Next Car. <em>Keep It Looking New.</em></h1>
+    <p>Two trusted Moncton names, one address — thoroughly inspected used cars from SureRide Auto Sales, paired with premium interior &amp; exterior detailing from J&amp;M Auto Care.</p>
+  </div>
+
+  <div class="body">
+
+    <div class="split">
+
+      <div class="panel sales">
+        <div class="panel-head">
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 17V11L6 6H18L20 11V17" stroke="#0a0a0a" stroke-width="2" stroke-linejoin="round"/><circle cx="7.5" cy="17.5" r="1.8" fill="#0a0a0a"/><circle cx="16.5" cy="17.5" r="1.8" fill="#0a0a0a"/></svg>
+          </div>
+          <div>
+            <span class="eyebrow">Auto Sales</span>
+            <h2>SureRide Auto Sales</h2>
+          </div>
+        </div>
+        <p class="panel-tag">"A sure ride, every time."</p>
+        <ul class="svc-list">
+          <li><span class="tick">&#10003;</span><div><b>150+ Point Inspected Inventory</b><span>Every vehicle checked before it hits the lot.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Buy, Sell &amp; Trade</b><span>Fair, transparent offers — no pressure, no games.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Honest, Straightforward Pricing</b><span>Real market value, explained clearly.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Ongoing Customer Support</b><span>We're here long after the paperwork is signed.</span></div></li>
+        </ul>
+      </div>
+
+      <div class="panel detail">
+        <div class="panel-head">
+          <div class="panel-icon">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2c1 4 2 5 8 8-6 3-7 4-8 8-1-4-2-5-8-8 6-3 7-4 8-8Z" stroke="#fff" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <span class="eyebrow">Auto Detailing</span>
+            <h2>J&amp;M Auto Care Detailing</h2>
+          </div>
+        </div>
+        <p class="panel-tag">"Superior care, flawless finish."</p>
+        <ul class="svc-list">
+          <li><span class="tick">&#10003;</span><div><b>Full Interior Detail</b><span>Deep shampoo, stain treatment &amp; odor removal.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Full Exterior Detail</b><span>Hand wash, clay/iron decon, trim &amp; chrome polish.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Paint Correction &amp; Wax</b><span>Multi-stage correction for a showroom finish.</span></div></li>
+          <li><span class="tick">&#10003;</span><div><b>Ceramic Coating Packages</b><span>Lasting gloss &amp; protection, up to 6 years.</span></div></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="bridge">
+      <div>
+        <h3>One Address. Two Reasons To Visit.</h3>
+        <p>Pick up your next SureRide, then let J&amp;M Auto Care make it shine inside and out — same lot, no extra stop.</p>
+      </div>
+      <span class="badge">SHOP &amp; SHINE</span>
+    </div>
+
+    <div class="proof">
+      <div class="cell"><div class="stat-num">500+</div><div class="stat-lbl">Cars Sold</div></div>
+      <div class="cell"><div class="stat-num">150+</div><div class="stat-lbl">Point Inspection</div></div>
+      <div class="cell"><div class="stat-num">6 YR</div><div class="stat-lbl">Ceramic Protection</div></div>
+      <div class="cell"><div class="stat-num">4.9&#9733;</div><div class="stat-lbl">Customer Rating</div></div>
+    </div>
+
+    <div class="steps">
+      <div class="step-head">
+        <span class="eyebrow">The Process</span>
+        <h3>From The Lot To Showroom-Ready</h3>
+      </div>
+      <div class="step-row">
+        <div class="step">
+          <span class="step-no">1</span>
+          <div>
+            <b>Browse &amp; Buy</b>
+            <span>Choose your inspected SureRide from the lot.</span>
+          </div>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <span class="step-no">2</span>
+          <div>
+            <b>Detail &amp; Protect</b>
+            <span>J&amp;M gives it a full detail and ceramic coat.</span>
+          </div>
+        </div>
+        <div class="step-arrow">&#8594;</div>
+        <div class="step">
+          <span class="step-no">3</span>
+          <div>
+            <b>Drive With Confidence</b>
+            <span>Showroom-fresh, inside and out, same day.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="foot">
+    <div>
+      <div class="foot-tag">Visit Us Today</div>
+      <div class="foot-tag2">SureRide Auto Sales &amp; J&amp;M Auto Care Detailing</div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.6 7-12a7 7 0 1 0-14 0c0 5.4 7 12 7 12Z" stroke="#6cd808" stroke-width="2"/><circle cx="12" cy="10" r="2.5" stroke="#6cd808" stroke-width="2"/></svg>
+        <div>
+          <span>Address</span>
+          <b>42 Brandon St, Unit 3<br>Moncton, NB&nbsp; E1C 7E6</b>
+        </div>
+      </div>
+      <div class="contact-item">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M4 5c0-1 1-2 2-2h2l2 5-2 1.5c1 2.4 3.1 4.5 5.5 5.5L15 13l5 2v2c0 1-1 2-2 2C10.8 19 4 12.2 4 5Z" stroke="#6cd808" stroke-width="2" stroke-linejoin="round"/></svg>
+        <div>
+          <span>Call Us</span>
+          <b>(506) 953-4722</b>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
