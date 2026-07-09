@@ -165,7 +165,7 @@ section { padding: 72px 0; }
   flex-shrink: 0;
 }
 
-.logo-icon { width: 46px; height: auto; }
+.logo-icon { width: 64px; height: auto; }
 
 .logo-text { display: flex; flex-direction: column; line-height: 1; }
 

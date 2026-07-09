@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
         '<div class="car-thumb">' +
           '<span class="badge-year">' + car.year + '</span>' +
           '<img src="' + car.image + '" alt="' + car.year + ' ' + car.make + ' ' + car.model + '" ' +
-            'onerror="this.onerror=null;this.src=\'assets/icon-car-check.svg\';this.style.opacity=0.35;">' +
+            'onerror="this.onerror=null;this.src=\'assets/logo-icon.png\';this.style.opacity=0.35;">' +
         '</div>' +
         '<div class="car-body">' +
           '<h3 class="car-title">' + car.year + ' ' + car.make + ' ' + car.model + '</h3>' +

@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
   if (!grid) return;
 
-  var CAR_ICON_SRC = 'assets/icon-car-check.svg';
+  var CAR_ICON_SRC = 'assets/logo-icon.png';
 
   function populateFilterOptions() {
     var makes = Array.from(new Set(SURERIDE_INVENTORY.map(function (c) { return c.make; }))).sort();
