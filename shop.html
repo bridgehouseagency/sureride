@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop Inventory | SureRide Auto Sales</title>
+<meta name="description" content="Browse SureRide Auto Sales inventory of quality inspected used cars. Sort and filter by make, year, and price.">
+<link rel="icon" type="image/svg+xml" href="assets/icon-car-check.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/icon-car-check.svg" class="logo-icon" alt="SureRide Auto Sales logo">
+      <span class="logo-text">
+        <span class="logo-name">SureRide</span>
+        <span class="logo-sub">AUTO SALES INC.</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="sell-trade.html">Sell/Trade</a>
+      <a href="service.html">Service</a>
+      <a href="about.html">About Us</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:+15551234567" class="phone-link">(555) 123-4567</a>
+      <a href="shop.html" class="btn btn-primary">Shop Now</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Inventory</div>
+      <h1>Shop Our Inventory</h1>
+      <p>Every vehicle on our lot passes a 150+ point inspection. Sort and filter to find your sure ride.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+
+      <div class="shop-toolbar">
+        <div class="field-group">
+          <label for="filterMake">Make</label>
+          <select id="filterMake">
+            <option value="all">All Makes</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="filterYear">Year</label>
+          <select id="filterYear">
+            <option value="all">All Years</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="sortBy">Sort By</label>
+          <select id="sortBy">
+            <option value="featured">Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="year-desc">Year: Newest First</option>
+            <option value="year-asc">Year: Oldest First</option>
+            <option value="make-asc">Make: A to Z</option>
+            <option value="mileage-asc">Mileage: Lowest First</option>
+          </select>
+        </div>
+        <span class="reset-link" id="resetFilters">Reset Filters</span>
+      </div>
+
+      <p class="results-count" id="resultsCount"></p>
+
+      <div class="car-grid" id="carGrid"></div>
+
+      <div class="empty-state hidden" id="emptyState">
+        <h3>No vehicles match your filters</h3>
+        <p>Try adjusting your make, year, or sort selection.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="bg-grey section-tight">
+    <div class="container cta-banner" style="background:var(--white); border:1px solid #ececec;">
+      <div>
+        <h2>Don't See What You're Looking For?</h2>
+        <p>Our inventory updates regularly. Reach out and we'll help you track down your next vehicle.</p>
+      </div>
+      <a href="mailto:sales@sureride.ca" class="btn btn-primary">Contact Sales</a>
+    </div>
+  </section>
+
+</main>
+
+<div id="modalRoot"></div>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <img src="assets/icon-car-check.svg" class="logo-icon" alt="">
+        <span class="logo-text">
+          <span class="logo-name">SureRide</span>
+          <span class="logo-sub">AUTO SALES INC.</span>
+        </span>
+      </a>
+      <p>Reliable service selling great, thoroughly inspected used cars. Buy, sell, or trade with confidence.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="TikTok">tt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="shop.html">Shop Inventory</a></li>
+        <li><a href="sell-trade.html">Sell / Trade</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get In Touch</h4>
+      <ul class="footer-links">
+        <li><a href="sell-trade.html">Get Trade Value</a></li>
+        <li><a href="sell-trade.html#appointment">Book Appointment</a></li>
+        <li><a href="https://jmautocare.ca/" target="_blank" rel="noopener">J&amp;M Auto Care</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><span><b>Address</b>123 Auto Lane, Your City, ON</span></li>
+        <li><span><b>Phone</b>(555) 123-4567</span></li>
+        <li><span><b>Email</b>sales@sureride.ca</span></li>
+        <li><span><b>Hours</b>Mon–Sat: 9am–6pm</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; 2026 SureRide Auto Sales Inc. All rights reserved.</span>
+    <span>Designed with care for drivers who want a sure ride.</span>
+  </div>
+</footer>
+
+<script src="js/cars-data.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

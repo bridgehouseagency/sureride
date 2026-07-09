@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sell or Trade Your Car | SureRide Auto Sales</title>
+<meta name="description" content="Get a trade value estimate for your vehicle or book an in-store appointment with SureRide Auto Sales.">
+<link rel="icon" type="image/svg+xml" href="assets/icon-car-check.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <img src="assets/icon-car-check.svg" class="logo-icon" alt="SureRide Auto Sales logo">
+      <span class="logo-text">
+        <span class="logo-name">SureRide</span>
+        <span class="logo-sub">AUTO SALES INC.</span>
+      </span>
+    </a>
+    <nav class="site-nav" id="siteNav">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="sell-trade.html" class="active">Sell/Trade</a>
+      <a href="service.html">Service</a>
+      <a href="about.html">About Us</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:+15551234567" class="phone-link">(555) 123-4567</a>
+      <a href="shop.html" class="btn btn-primary">Shop Now</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Sell / Trade</div>
+      <h1>Sell or Trade Your Vehicle</h1>
+      <p>Get a fair trade value estimate online, or book an in-store appointment for a hands-on offer — your choice.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Tell Us About Your Vehicle</h3>
+          <p>Submit your vehicle details online or bring it in for a walk-around.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>We Review &amp; Respond</h3>
+          <p>Our team evaluates your vehicle against current market value.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Get Paid or Trade In</h3>
+          <p>Accept your offer, sell outright, or apply the value toward your next ride.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-grey">
+    <div class="container">
+
+      <div class="tab-switch">
+        <button type="button" class="active" data-target="tradeValuePanel">Get Trade Value</button>
+        <button type="button" data-target="appointmentPanel">Book In-Store Offer</button>
+      </div>
+
+      <!-- ===================== TRADE VALUE PANEL ===================== -->
+      <div class="form-panel active" id="tradeValuePanel">
+        <div class="form-card">
+
+          <div class="success-banner" id="tradeSuccessBanner">
+            <div class="check">&#10003;</div>
+            <div>
+              <strong>Submission received!</strong>
+              <p></p>
+            </div>
+          </div>
+
+          <div class="section-head">
+            <span class="eyebrow">Online Trade Value</span>
+            <h2>Tell Us About Your Vehicle</h2>
+            <p>Fill out your vehicle details below and our team will review your submission and follow up with an estimated value.</p>
+          </div>
+
+          <form id="tradeValueForm" novalidate>
+            <div class="form-grid">
+
+              <div class="field-group">
+                <label class="required" for="tvYear">Year</label>
+                <input type="number" id="tvYear" name="year" min="1980" max="2027" placeholder="e.g. 2020" required>
+              </div>
+              <div class="field-group">
+                <label class="required" for="tvMake">Make</label>
+                <input type="text" id="tvMake" name="make" placeholder="e.g. Toyota" required>
+              </div>
+
+              <div class="field-group">
+                <label class="required" for="tvModel">Model</label>
+                <input type="text" id="tvModel" name="model" placeholder="e.g. Camry" required>
+              </div>
+              <div class="field-group">
+                <label for="tvTrim">Trim</label>
+                <input type="text" id="tvTrim" name="trim" placeholder="e.g. SE">
+              </div>
+
+              <div class="field-group">
+                <label for="tvEngine">Engine</label>
+                <input type="text" id="tvEngine" name="engine" placeholder="e.g. 2.5L 4-Cyl">
+              </div>
+              <div class="field-group">
+                <label for="tvDrivetrain">Drivetrain</label>
+                <select id="tvDrivetrain" name="drivetrain">
+                  <option value="">Select drivetrain</option>
+                  <option>FWD</option>
+                  <option>RWD</option>
+                  <option>AWD</option>
+                  <option>4WD</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="tvTransmission">Transmission</label>
+                <select id="tvTransmission" name="transmission">
+                  <option value="">Select transmission</option>
+                  <option>Automatic</option>
+                  <option>Manual</option>
+                  <option>CVT</option>
+                </select>
+              </div>
+              <div class="field-group">
+                <label for="tvBodyStyle">Body Style</label>
+                <select id="tvBodyStyle" name="bodyStyle">
+                  <option value="">Select body style</option>
+                  <option>Sedan</option>
+                  <option>SUV</option>
+                  <option>Truck</option>
+                  <option>Wagon</option>
+                  <option>Coupe</option>
+                  <option>Hatchback</option>
+                  <option>Van / Minivan</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label class="required" for="tvMileage">Mileage</label>
+                <input type="number" id="tvMileage" name="mileage" min="0" placeholder="e.g. 45000" required>
+              </div>
+              <div class="field-group">
+                <label class="required" for="tvFullName">Full Name</label>
+                <input type="text" id="tvFullName" name="fullName" placeholder="Your full name" required>
+              </div>
+
+              <div class="field-group">
+                <label class="required" for="tvEmail">Email</label>
+                <input type="email" id="tvEmail" name="email" placeholder="you@example.com" required>
+              </div>
+              <div class="field-group">
+                <label class="required" for="tvPhone">Phone</label>
+                <input type="tel" id="tvPhone" name="phone" placeholder="(555) 123-4567" required>
+              </div>
+
+              <div class="field-group full">
+                <label class="required" for="tvAddress">Address</label>
+                <input type="text" id="tvAddress" name="address" placeholder="Street, City, Province, Postal Code" required>
+              </div>
+
+              <div class="field-group full">
+                <label for="tvNotes">Additional Notes</label>
+                <textarea id="tvNotes" name="notes" rows="4" placeholder="Condition, accident history, features, etc."></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top:24px;">Submit for Review</button>
+            <p class="form-note">We'll review your submission and get back to you within 1 business day with an estimated trade value.</p>
+          </form>
+
+        </div>
+      </div>
+
+      <!-- ===================== IN-STORE OFFER PANEL ===================== -->
+      <div class="form-panel" id="appointmentPanel">
+        <div class="form-card" id="appointment">
+
+          <div class="success-banner" id="appointmentSuccessBanner">
+            <div class="check">&#10003;</div>
+            <div>
+              <strong>Appointment requested!</strong>
+              <p></p>
+            </div>
+          </div>
+
+          <div class="section-head">
+            <span class="eyebrow">In-Store Offer</span>
+            <h2>Book an Appointment</h2>
+            <p>Prefer a hands-on evaluation? Book a time to bring your vehicle in and get an in-person offer.</p>
+          </div>
+
+          <form id="appointmentForm" novalidate>
+            <div class="form-grid">
+
+              <div class="field-group">
+                <label class="required" for="apptName">Full Name</label>
+                <input type="text" id="apptName" name="apptName" placeholder="Your full name" required>
+              </div>
+              <div class="field-group">
+                <label class="required" for="apptPhone">Phone</label>
+                <input type="tel" id="apptPhone" name="apptPhone" placeholder="(555) 123-4567" required>
+              </div>
+
+              <div class="field-group">
+                <label class="required" for="apptEmail">Email</label>
+                <input type="email" id="apptEmail" name="apptEmail" placeholder="you@example.com" required>
+              </div>
+              <div class="field-group">
+                <label for="apptVehicle">Vehicle (Year / Make / Model)</label>
+                <input type="text" id="apptVehicle" name="apptVehicle" placeholder="e.g. 2018 Honda Civic">
+              </div>
+
+              <div class="field-group">
+                <label class="required" for="apptDate">Preferred Date</label>
+                <input type="date" id="apptDate" name="apptDate" required>
+              </div>
+              <div class="field-group">
+                <label class="required" for="apptTime">Preferred Time</label>
+                <input type="time" id="apptTime" name="apptTime" required>
+              </div>
+
+              <div class="field-group full">
+                <label for="apptNotes">Notes</label>
+                <textarea id="apptNotes" name="apptNotes" rows="4" placeholder="Anything else we should know before your visit?"></textarea>
+              </div>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" style="margin-top:24px;">Book Appointment</button>
+            <p class="form-note">We'll confirm your appointment by phone or email ahead of your visit.</p>
+          </form>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="index.html" class="logo">
+        <img src="assets/icon-car-check.svg" class="logo-icon" alt="">
+        <span class="logo-text">
+          <span class="logo-name">SureRide</span>
+          <span class="logo-sub">AUTO SALES INC.</span>
+        </span>
+      </a>
+      <p>Reliable service selling great, thoroughly inspected used cars. Buy, sell, or trade with confidence.</p>
+      <div class="social-row">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="TikTok">tt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul class="footer-links">
+        <li><a href="shop.html">Shop Inventory</a></li>
+        <li><a href="sell-trade.html">Sell / Trade</a></li>
+        <li><a href="service.html">Service</a></li>
+        <li><a href="about.html">About Us</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Get In Touch</h4>
+      <ul class="footer-links">
+        <li><a href="sell-trade.html">Get Trade Value</a></li>
+        <li><a href="sell-trade.html#appointment">Book Appointment</a></li>
+        <li><a href="https://jmautocare.ca/" target="_blank" rel="noopener">J&amp;M Auto Care</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul class="footer-contact">
+        <li><span><b>Address</b>123 Auto Lane, Your City, ON</span></li>
+        <li><span><b>Phone</b>(555) 123-4567</span></li>
+        <li><span><b>Email</b>sales@sureride.ca</span></li>
+        <li><span><b>Hours</b>Mon–Sat: 9am–6pm</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; 2026 SureRide Auto Sales Inc. All rights reserved.</span>
+    <span>Designed with care for drivers who want a sure ride.</span>
+  </div>
+</footer>
+
+<script src="js/sell-trade.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
